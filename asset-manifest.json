@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/asteroid/static/css/main.3b71cc2a.css",
+    "main.js": "/asteroid/static/js/main.cf167aed.js",
+    "static/js/453.bd6d480b.chunk.js": "/asteroid/static/js/453.bd6d480b.chunk.js",
+    "index.html": "/asteroid/index.html",
+    "main.3b71cc2a.css.map": "/asteroid/static/css/main.3b71cc2a.css.map",
+    "main.cf167aed.js.map": "/asteroid/static/js/main.cf167aed.js.map",
+    "453.bd6d480b.chunk.js.map": "/asteroid/static/js/453.bd6d480b.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3b71cc2a.css",
+    "static/js/main.cf167aed.js"
+  ]
+}
